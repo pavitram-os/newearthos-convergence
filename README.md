@@ -1,6 +1,6 @@
-# New Earth OS: Convergence
+# New Earth OS: Together
 
-Przestrzeń, w której ludzie, wspólnoty i projekty spotykają się i tworzą razem.
+Tu razem tworzymy New Earth OS: przestrzeń, w której ludzie, wspólnoty i projekty spotykają się i tworzą razem.
 
 To repozytorium służy do rozwijania samej platformy. Strona newearthos.org ma osobne repozytorium.
 
@@ -17,6 +17,7 @@ To repozytorium służy do rozwijania samej platformy. Strona newearthos.org ma 
 - Każda zmiana powstaje na osobnej gałęzi i trafia do `main` przez pull request.
 - Współtwórcy pracują na gałęziach zaczynających się od ich imienia, na przykład `imie/nowy-quest`. Agenci AI używają `claude/…`, `codex/…` i `agent/…`.
 - Do `main` scala właściciel repozytorium.
+- Część zmian przychodzi sama, jako pull request z gałęzi `agent/z-newearthos`. Nie dopisuj nic do tej gałęzi, bo automat ją nadpisuje.
 - W opisie pull requestu piszemy, co się zmienia i jak to sprawdzić.
 
 ## Czego tu nie wkładamy
