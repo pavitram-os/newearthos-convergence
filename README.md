@@ -1,6 +1,6 @@
-# New Earth OS: Convergence
+# New Earth OS: Together
 
-Przestrzeń, w której ludzie, wspólnoty i projekty spotykają się i tworzą razem.
+Tu razem tworzymy New Earth OS: przestrzeń, w której ludzie, wspólnoty i projekty spotykają się i tworzą razem.
 
 To repozytorium służy do rozwijania samej platformy. Strona newearthos.org ma osobne repozytorium.
 
